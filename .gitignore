@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.idea/
+.coverage
+htmlcov/
+data/*.json
+.pytest_cache/
